@@ -9,12 +9,10 @@ Session: 2023–2024,
 Year: 3rd Year
 Semester: 1st Semester
 
-Course	Software Engineering and Project Management
-Total Marks	40
-Duration	1 Hour
+Course	Software Engineering and Project Management,
+Total Marks	40,
+Duration	1 Hour,
 Total Questions	10
-Marks per Question	4
-Question Type	Short Answer and Conceptual Questions
 
 Software Engineering: 
 
