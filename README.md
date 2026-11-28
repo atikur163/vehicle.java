@@ -19,7 +19,7 @@ CO5	Explain enterprise application architecture patterns (Fowler's EAA patterns)
 
 CO6	Explain user interface design principles and interaction modalities.
 
-Section A: Knowledge (C1), 10 Marks (5 x 2)
+Section A: Knowledge (C1), 12 Marks
 
 1. (a) Define software design. (b) Name the two basic steps of the design process. [2] (CO1, Knowledge (C1))
 
@@ -27,7 +27,7 @@ Section A: Knowledge (C1), 10 Marks (5 x 2)
 
 3. Define software architecture according to Clements et al. [2] (CO3, Knowledge (C1))
 
-4. Name the three categories of GoF design patterns and write one pattern from each category. [2] (CO4, Knowledge (C1))
+4. Name the three categories of GoF design patterns and write one pattern from each category. [4] (CO4, Knowledge (C1))
 
 5. List the three layers of an enterprise application architecture. [2] (CO5, Knowledge (C1))
 
